@@ -1,0 +1,22 @@
+﻿MIMO V1.0 第三方组件说明
+
+本版实际使用：
+1. Python 3.12.10 嵌入运行环境，原许可证见 runtime/LICENSE.txt；随包 Python 库的许可及元数据保留在各库及 *.dist-info 目录。
+2. OpenVoice V2 本地音色转换，代码和模型来源：
+   https://github.com/myshell-ai/OpenVoice
+   https://huggingface.co/myshell-ai/OpenVoiceV2
+   MIT 许可见 licenses/OpenVoice-LICENSE.txt。上游水印保留。
+3. WavMark，来源 https://github.com/wavmark/wavmark ，模型 https://huggingface.co/M4869/WavMark ，MIT 许可见 licenses/WavMark-LICENSE.txt。
+4. sherpa-onnx 中文流式识别，运行库 Apache-2.0 许可见 licenses/sherpa-onnx-LICENSE.txt。
+   精确 ONNX 制品来自官方 sherpa-onnx 发布；官方文档将该型号关联到以下 checkpoint 仓库，其模型卡标注 Apache-2.0：
+   https://k2-fsa.github.io/sherpa/onnx/pretrained_models/online-ctc/zipformer-ctc-models.html
+   https://huggingface.co/csukuangfj/icefall-streaming-zipformer-small-ctc-zh-2025-04-01
+5. VB-Audio VB-CABLE Pack46，原版 ZIP 及全部原文件按原样携带，不修改、不重签名。官方允许与其他应用一起按原样分发；专业、企业等使用的授权要求仍适用：
+   https://vb-audio.com/Services/licensing.htm
+   原版文件见 third-party/VB-CABLE；原 ZIP 的 SHA256：BC44E8974191A5A2427D6C979E2DAB08DBB09925F3F435DFA2F0BA3E45B6EB90。
+6. NSIS 3.13 / Modern UI 2 安装与卸载引擎，许可见 licenses/NSIS-LICENSE.txt；工具源与许可说明：https://nsis.sourceforge.io/Docs/AppendixI.html 。
+
+本地 C++ 运行库 msvcp140.dll、vcomp140.dll 从随附 scikit-learn 原始二进制包复制到 Python 目录，保留原始 Microsoft 签名及所属组件许可，不依赖用户另外下载安装。
+
+本版未集成 F5-TTS 的非商业预训练权重，也不调用 Vocos。旧试验版本的说明不代表本版包含这些模型。
+软件发布者署名不改变任何第三方的原始版权或签名身份。

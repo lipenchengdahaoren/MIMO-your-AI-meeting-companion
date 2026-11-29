@@ -1,0 +1,25 @@
+﻿MIMO V1.0：代码签名与误报处理
+
+当前状态
+未购买、未配置代码签名证书。MIMO.exe、MIMO 安装包和本程序生成的卸载器均为未签名版本。Windows 文件属性中的“MIMO 项目组”是版本信息，不是已验证的发布者身份。随包原版会议驱动保留其独立原始签名。
+
+不使用证书时的可行措施
+• 使用成熟的 NSIS 标准向导，保留清晰版本信息、固定发布者及可复现构建脚本；不使用 UPX、额外加壳、隐藏下载器或临时解包自运行的单文件 Python 启动器。
+• 发布同一份固定安装包，从可信 HTTPS 渠道提供下载，并公开 SHA256；不要在发布后反复修改文件。
+• 发布前使用更新后的 Microsoft Defender 扫描安装包和安装目录。有真实检测时先核查原因；确认误报后，通过厂商渠道提交样本复核。Defender 提交入口：https://www.microsoft.com/wdsi/filesubmission 。提交恶意软件误报与申请 SmartScreen 下载信誉不是同一件事，不能承诺提交后立即消除提示。
+• 对用户明确说明未签名状态、实际功能、数据处理和卸载方法。划词朗读使用 Windows 的文字访问能力及鼠标事件，不记录按键；可在设置中关闭。
+• 普通 SmartScreen 提醒中，只有核对可信来源和校验值后，且系统确实提供选项时，才考虑“更多信息 - 仍要运行”。不要关闭杀软、伪造签名或要求用户信任未知根证书。
+
+无法仅靠打包解决的部分
+未签名程序仍可能显示“未知发布者”或“Windows 已保护你的电脑”。Windows 11 Smart App Control 或企业策略可能直接阻止，且没有“仍要运行”按钮。不能承诺所有普通 Windows 用户都无提示安装；不要为运行此版本而关闭系统保护。
+
+之后有证书时
+申请受信任 CA 的 Authenticode 代码签名证书；也可在符合地区和身份条件时选择微软的 Artifact Signing 服务。单纯自签名不能让公众电脑自动信任。
+构建工具提供 -CertificateThumbprint / -SignToolPath：先签 MIMO.exe，在 NSIS 编译时签生成的卸载器，最后签安装包，使用 SHA256 和可信时间戳。保留已经签名的第三方驱动原样；不冒充第三方发布者。
+签名展示的是证书中的真实身份，不是任意填写的 CompanyName。即使签名，新文件也可能有 SmartScreen 提醒；不宣传“EV 证书可以立刻跳过 SmartScreen”。若目标环境启用严格应用控制，还要验证 Python、DLL、PYD 等全部可执行依赖的兼容性。
+当前无证书，因此证书签名路径仅提供脚本，未做真实证书签名验收。
+
+官方资料
+https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation
+https://learn.microsoft.com/windows/apps/develop/smart-app-control/code-signing-for-smart-app-control
+https://nsis.sourceforge.io/Docs/Modern%20UI%202/Readme.html

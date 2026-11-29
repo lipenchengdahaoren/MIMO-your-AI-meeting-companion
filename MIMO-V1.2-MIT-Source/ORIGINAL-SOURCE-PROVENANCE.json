@@ -1,0 +1,354 @@
+{
+  "source_archive": "MIMO-V1.2-BuildKit.zip",
+  "archive_sha256": "a0a4a9cf963371213b19eb99988049300ba92e893780cd1538c40bcd49bf2506",
+  "status": "original V1.2 source extracted unchanged; no decompiled replacement",
+  "omitted": [
+    "inputs/",
+    "tools/",
+    "work/",
+    "dist/"
+  ],
+  "original_files": [
+    {
+      "file": ".gitignore",
+      "sha256": "c39701c1a074fa4fdf924b269a95c6c0a5fc79e9ef8887948c986c9058580801",
+      "bytes": 31
+    },
+    {
+      "file": "app-src/backend/__pycache__/audio_quality.cpython-312.pyc",
+      "sha256": "e943e006da7b9fc192e6919a5a3eb05a61b0f6888a777d82dd9b8b038c4c0454",
+      "bytes": 1595
+    },
+    {
+      "file": "app-src/backend/__pycache__/open_asr.cpython-312.pyc",
+      "sha256": "2bdc07aceaca65c3db1b7b71b196dda5531edbc9d7209057d9614c9759a79e24",
+      "bytes": 9392
+    },
+    {
+      "file": "app-src/backend/__pycache__/voice.cpython-312.pyc",
+      "sha256": "966d085f59e7ed92dc4ec95e0ebfc0f91f756456154de5b432341d916598419e",
+      "bytes": 18418
+    },
+    {
+      "file": "app-src/backend/audio_quality.py",
+      "sha256": "11f9598b6180aa50cf033ee7bd67815caaac009814a09bccbe9aaf5ca8a9eb2f",
+      "bytes": 679
+    },
+    {
+      "file": "app-src/backend/bridge.py",
+      "sha256": "ffbd2afa2961e9bb58af70877eb609defa4aa2d5af44c5fd8d5d20a37a72f148",
+      "bytes": 4194
+    },
+    {
+      "file": "app-src/backend/open_asr.py",
+      "sha256": "1cf9620bc9f7ff21c88050e528583f866c83448598daa2531082ea199f1a2042",
+      "bytes": 4575
+    },
+    {
+      "file": "app-src/backend/openvoice/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "app-src/backend/openvoice/api.py",
+      "sha256": "6830abaf9b0ea6023fe7e3df3d9a0a1fd9b73a7dbbc13f8a892da009052637b9",
+      "bytes": 7823
+    },
+    {
+      "file": "app-src/backend/openvoice/attentions.py",
+      "sha256": "6a392057838e6051afc8beed43c2d1279d75de8c8b600552e7232ad930b356c3",
+      "bytes": 16360
+    },
+    {
+      "file": "app-src/backend/openvoice/commons.py",
+      "sha256": "046943d265635c3d9c99195562e703564a26300981a7db5b87d4cd3fd180ae0d",
+      "bytes": 4956
+    },
+    {
+      "file": "app-src/backend/openvoice/mel_processing.py",
+      "sha256": "b8fd9924f8fb4c5b31031e04464c4a8145104e4bdfc3c29ecb6c485fa3b5c049",
+      "bytes": 6098
+    },
+    {
+      "file": "app-src/backend/openvoice/models.py",
+      "sha256": "54f9e8284a0e9a89c75cb3163d2694cf34d90a5d05cfbcbf12ccd4f0b1ba2dc8",
+      "bytes": 16801
+    },
+    {
+      "file": "app-src/backend/openvoice/modules.py",
+      "sha256": "b2376049141934eb63bb4d905920c486a286bec65f0735b78ba52b2fb54564d0",
+      "bytes": 19010
+    },
+    {
+      "file": "app-src/backend/openvoice/openvoice_app.py",
+      "sha256": "dbceadc3edd3d4ba578af6ddd7dcbe666194328670ffa56e8272fa9df4c37ad2",
+      "bytes": 11625
+    },
+    {
+      "file": "app-src/backend/openvoice/se_extractor.py",
+      "sha256": "deb53f75846b8f6e0e331a3b875b8f9e44cd03cdb99a1a8a143ff73376d69ae3",
+      "bytes": 5145
+    },
+    {
+      "file": "app-src/backend/openvoice/text/__init__.py",
+      "sha256": "f04afd34eb0f2258eeb19a8bac80ce329eb2b2b4c0c13dc0c0502f6a752d19b5",
+      "bytes": 2757
+    },
+    {
+      "file": "app-src/backend/openvoice/text/cleaners.py",
+      "sha256": "ddd518de8e37112ee357475d355428d12ee3462eeb5152dfdaa16594c8313ba6",
+      "bytes": 846
+    },
+    {
+      "file": "app-src/backend/openvoice/text/english.py",
+      "sha256": "f439b50c707a4a8dd383af3e992ead4ccabab43eb8c5ab515d4b2dfcdbd85f10",
+      "bytes": 5559
+    },
+    {
+      "file": "app-src/backend/openvoice/text/mandarin.py",
+      "sha256": "147cb7c5db5cc3104660dd50df145435bb103c49209166df0c50a18706dcb077",
+      "bytes": 7717
+    },
+    {
+      "file": "app-src/backend/openvoice/text/symbols.py",
+      "sha256": "d957e98403192800ec9cad22bd973f2505ba0794bfd19a53df6f292608467f04",
+      "bytes": 2588
+    },
+    {
+      "file": "app-src/backend/openvoice/transforms.py",
+      "sha256": "e6798989a0d75cbec45e7e24e3697e1c4886b3664c6a80a452645ef1d2a93f9c",
+      "bytes": 7253
+    },
+    {
+      "file": "app-src/backend/openvoice/utils.py",
+      "sha256": "87c1e5b375503e07098d7d21d5493a96f2a4f084893dade063f6aac5065638bd",
+      "bytes": 5776
+    },
+    {
+      "file": "app-src/backend/personal_voice.py",
+      "sha256": "d171cd496d0611217424e7df0d0e5eb6ce291b5c53f56792948084845deb0543",
+      "bytes": 8098
+    },
+    {
+      "file": "app-src/backend/speaker_capture.py",
+      "sha256": "78327cec8ee15adb5ddf137a81a0e3bcfe28df9a0f18a4904a016625db49985f",
+      "bytes": 2136
+    },
+    {
+      "file": "app-src/backend/voice.py",
+      "sha256": "c2400093f0ee96c8b85bf9ea3b7343ab0e3f0619cd69c676a1b33f86ea05925a",
+      "bytes": 10331
+    },
+    {
+      "file": "app-src/backend/voice_model.py",
+      "sha256": "866c4ee4be068c5ef418a08c519fc72816f873f54a16eda945fd55e4ac6ccc3b",
+      "bytes": 3030
+    },
+    {
+      "file": "app-src/backend/voice_model_worker.py",
+      "sha256": "e06e2994c25ac4455a53513667940948efc81c01c09796344db48d6937a1d38a",
+      "bytes": 1469
+    },
+    {
+      "file": "app-src/src/Ai.xaml",
+      "sha256": "bd99fe71f8a29f978fc0f0e23be1fb058759692eba3b359547e405c798214aaa",
+      "bytes": 6211
+    },
+    {
+      "file": "app-src/src/App.cs",
+      "sha256": "0896f51c7c69ee4a4f8e531a64c05e4260f7d38826aff7c9a8f31b56565feb13",
+      "bytes": 67553
+    },
+    {
+      "file": "app-src/src/app.manifest",
+      "sha256": "8cf30afb444a7617d5b4b54aa523974e397806a24217090240ceb9729b801b2d",
+      "bytes": 561
+    },
+    {
+      "file": "app-src/src/CapturePrivacy.cs",
+      "sha256": "1cd9b6ef4c4320fc851ab568a49357592be3acf11561a416e87c979fac6a0f8d",
+      "bytes": 635
+    },
+    {
+      "file": "app-src/src/Diagnostics.cs",
+      "sha256": "1fa895e7db245938b312ad9ef0bc485f2865752c22f9cab3bcebccdeeed4b740",
+      "bytes": 2129
+    },
+    {
+      "file": "app-src/src/Home.xaml",
+      "sha256": "9871c50a253a723aac75973e987bc3958852033985e79f22e1212db664b0032c",
+      "bytes": 5741
+    },
+    {
+      "file": "app-src/src/Instant.xaml",
+      "sha256": "21b7e234e31d28002c51f8e8e166d036ae93819b5b38d83bc4243f3e22d334f7",
+      "bytes": 5646
+    },
+    {
+      "file": "app-src/src/Mimo.csproj",
+      "sha256": "2ae771cb95bb52468b538285cbec5b37dc9c712246a1e8f86d423b6cdfef657b",
+      "bytes": 1137
+    },
+    {
+      "file": "app-src/src/mimo.ico",
+      "sha256": "994730ee7129bdb9a5283eb9e0f93bbdc27c35a25260104c1a3c0bedd843ef26",
+      "bytes": 361102
+    },
+    {
+      "file": "app-src/src/ReleaseSupport.cs",
+      "sha256": "d2d8034631d2a6130288c3caa6eb4d08528716fadb87f578ce02c3682b75251c",
+      "bytes": 2926
+    },
+    {
+      "file": "app-src/src/SelectionReader.cs",
+      "sha256": "5d944bcb05cb3e1f8df1dc27d217cbf00e8ab12d75e7d9a1061499dbf7194ce0",
+      "bytes": 11572
+    },
+    {
+      "file": "app-src/src/Services.cs",
+      "sha256": "19686a8feb0e223ace1c205a6c3880d32d611c58517a676ab0e5de95406d7c15",
+      "bytes": 12351
+    },
+    {
+      "file": "app-src/src/Shell.xaml",
+      "sha256": "8895b0d9f7f1ca4488764aadd7e789a37f7860717f491c3ec51584df7d4b25b1",
+      "bytes": 7506
+    },
+    {
+      "file": "assets/header.bmp",
+      "sha256": "3f089a1c093f434ef1bade3f03a3b489b7f2673b7c84cf152a3330671793f0bb",
+      "bytes": 25818
+    },
+    {
+      "file": "assets/mimo.ico",
+      "sha256": "994730ee7129bdb9a5283eb9e0f93bbdc27c35a25260104c1a3c0bedd843ef26",
+      "bytes": 361102
+    },
+    {
+      "file": "assets/wizard.bmp",
+      "sha256": "5ead4c68685294e6127b9dcfb78a81dde674611c54da37316b6a5b1baa426295",
+      "bytes": 154542
+    },
+    {
+      "file": "build.ps1",
+      "sha256": "b44d826a172a063035b96b3653d9d1c08bf2f545517b6aa6ce1752328419831a",
+      "bytes": 11530
+    },
+    {
+      "file": "docs/LICENSE.txt",
+      "sha256": "ca62126df0eda2ed9e8aae25762f7735bbab51940608743edb006484b3fd3c09",
+      "bytes": 2144
+    },
+    {
+      "file": "docs/MIMO-V1.0-新手安装说明.pdf",
+      "sha256": "926e3494ffeb910458b4ac56d9509d86db6256d89b742e4677ebfc378eb1ad49",
+      "bytes": 41209
+    },
+    {
+      "file": "docs/NSIS-LICENSE.txt",
+      "sha256": "388357c1215ff403c5ebde3a5ecd273e68f8b79a579996775245d1ee65442aba",
+      "bytes": 15632
+    },
+    {
+      "file": "docs/THIRD-PARTY.txt",
+      "sha256": "9d43d318032bacabd7220be108579e141f1fb28219cfb1837ddaa7b721ac8cd9",
+      "bytes": 2023
+    },
+    {
+      "file": "docs/下载页文案.txt",
+      "sha256": "77c070b46f4fbb6d01bccf5ba1f1560bfd1870d1863db20729917862ca3ef98a",
+      "bytes": 1766
+    },
+    {
+      "file": "docs/安全与签名说明.txt",
+      "sha256": "1a9d603f4f01c31a7dd5acaf83f6aafa3910884df4330678b5db8a591b65c207",
+      "bytes": 2998
+    },
+    {
+      "file": "docs/安装说明.html",
+      "sha256": "39eee8c956745949588c7de59bf16ba1fc887fa44b297fdc72e9c4076e902841",
+      "bytes": 34068
+    },
+    {
+      "file": "installer/MIMO.nsi",
+      "sha256": "3a7233b7a462527a7920224df9416e99bbf7d1f405958e7bb5e730693838482f",
+      "bytes": 15377
+    },
+    {
+      "file": "release-lock.json",
+      "sha256": "7da17acdaab8cd83305bed546b8d8ebcc4c266dd7dee4f0d312aa1230de27b65",
+      "bytes": 593
+    },
+    {
+      "file": "scripts/qa/audio_test.py",
+      "sha256": "4b3a2c477fb41f00a8e82fc64baf89cf93efdad1e83d7bec82ef0a2f75a33327",
+      "bytes": 1795
+    },
+    {
+      "file": "scripts/qa/audit_imports.py",
+      "sha256": "cc04674d8f579c5164ac043e90e47ba16bf6b1ada1717698f120da3388608cd4",
+      "bytes": 1264
+    },
+    {
+      "file": "scripts/qa/backend_test.py",
+      "sha256": "97d3b0f704e73e469ca9bbecd094dc3445de55cadba78683f4b3ad8f5316aeed",
+      "bytes": 2496
+    },
+    {
+      "file": "scripts/qa/check_logs.py",
+      "sha256": "804332d94e4eea2c5ea3b0c5dee3cd3925467b66d70c4b1c569b2167db42979d",
+      "bytes": 700
+    },
+    {
+      "file": "scripts/qa/FeatureQa.cs",
+      "sha256": "1f11da03d23e3e2c8c6a82db8f38f607b68079d80860c78794edeffbb9921d84",
+      "bytes": 4211
+    },
+    {
+      "file": "scripts/qa/mock_ai.py",
+      "sha256": "62f2e6a485f4da4262e702568d63f92b1a55b1bf53187c47ac9f910adcf6fb11",
+      "bytes": 1297
+    },
+    {
+      "file": "scripts/qa/NativeQa.cs",
+      "sha256": "f2033ab6d11674734030f7c7ef4325e19248a3c4a7b29aa1927fdf264af8b244",
+      "bytes": 2694
+    },
+    {
+      "file": "scripts/qa/RegressionQa.cs",
+      "sha256": "0585de625664f739d5f9230526e616292deb67d6180e31942bee79443718bfcb",
+      "bytes": 4350
+    },
+    {
+      "file": "scripts/qa/WizardQa.cs",
+      "sha256": "2523ff71db69fbecbf87aa493adcf103c4cc7522d5840ff9a9e6bfa7dc620e94",
+      "bytes": 6184
+    },
+    {
+      "file": "scripts/sign-file.ps1",
+      "sha256": "3750a8ba7001c55b976b969418dca5c27ed18ee637add5ddab7f75127d321742",
+      "bytes": 636
+    },
+    {
+      "file": "V1.1修复与复测说明.txt",
+      "sha256": "b98a3b8e15eee078b0a871939baae91f87839e09e9ed28afb84a8411e5ebe236",
+      "bytes": 4489
+    },
+    {
+      "file": "V1.2更新与日志说明.txt",
+      "sha256": "fb1e06880abaece2f1ad2b8b286d27655f0ec2d901e585ffa6ef646913aeb636",
+      "bytes": 4583
+    },
+    {
+      "file": "构建与发布说明.txt",
+      "sha256": "7d40e27a9e64fe11a24d4dedd7df8397036c68a022673dcb0e02e1c49dde6352",
+      "bytes": 5680
+    }
+  ],
+  "publication_changes": [
+    "MIMO-owned code licensed under MIT, copyright 2026 MIMO 项目组",
+    "Added root LICENSE/README.md/NOTICE.md and GitHub publishing guide; retained OpenVoice upstream LICENSE",
+    "docs/LICENSE.txt synchronized to MIT; .gitignore and preparation README updated",
+    "Original C# and Python source files unchanged; original_files describes archive baseline before publication edits"
+  ]
+}

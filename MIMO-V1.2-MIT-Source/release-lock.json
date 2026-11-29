@@ -1,0 +1,20 @@
+﻿{
+  "product": "MIMO",
+  "version": "1.0.0",
+  "publisher": "MIMO 项目组",
+  "compiler": "NSIS 3.13",
+  "inputs": {
+    "inputs/payload-base.zip": {
+      "bytes": 546572215,
+      "sha256": "99f04d6b0c042e90f3c7afefb0c093718b3c23d6dfcf3f39da66d88f7bc166bf"
+    },
+    "inputs/VBCABLE_Driver_Pack46.zip": {
+      "bytes": 1324680,
+      "sha256": "bc44e8974191a5a2427d6c979e2dab08dbb09925f3f435dfa2f0ba3e45b6eb90"
+    },
+    "tools/nsis-3.13.zip": {
+      "bytes": 2363925,
+      "sha256": "ba63dffc4410ee89193e1cb5a41989991bd77c61068da17e3156d136b7b0b3d8"
+    }
+  }
+}
